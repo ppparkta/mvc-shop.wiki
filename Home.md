@@ -1,6 +1,6 @@
 **인프런, 스프링 MVC 1편 - 백엔드 웹 개발 핵심 기술** 강의를 수강하며 정리한 노트입니다.
 
-1. <a href="">웹 애플리케이션 이해</a> <br/>
+1. <a href="https://github.com/ppparkta/mvc-shop/wiki/%EC%9B%B9-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EC%9D%B4%ED%95%B4">웹 애플리케이션 이해</a> <br/>
 2. <a href="">서블릿</a> <br/>
 3. <a href="">서블릿, JSP, MVC 패턴</a> <br/>
 4. <a href="">MVC 프레임워크 만들기</a> <br/>
