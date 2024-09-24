@@ -6,29 +6,21 @@
 
 앞에서 만든 FrontController가 실제 스프링 MVC에서는 `DispatcherServlet`으로 구현되어 있음
 
-<aside>
-💡
-
-**DispatcherServlet 흐름**
-
-1. **핸들러 조회**: 핸들러 매핑을 통해 요청 URL에 매핑된 핸들러 조회
-2. **핸들러 어댑터 조회**: 핸들러를 실행할 수 있는 핸들러 어댑터 조회
-3. **핸들러 어댑터 실행**: 핸들러 어댑터 실행
-4. **핸들러 실행: 핸들러** 어댑터가 실제 핸들러 실행
-5. **ModelAndView 반환**: 핸들러 어댑터는 반환받은 정보를 ModelAndView로 변환해서 반환
-6. **viewResolver 호출**: 뷰 리졸버 찾고 실행
-7. **View 반환**: 뷰 리졸거나 논리이름→물리이름으로 바꾸고 렌더링 담당하는 뷰 객체 반환
-8. **뷰 렌더링**: 뷰를 통해 뷰 렌더링
-</aside>
+>💡**DispatcherServlet 흐름**
+>
+>1. **핸들러 조회**: 핸들러 매핑을 통해 요청 URL에 매핑된 핸들러 조회
+>2. **핸들러 어댑터 조회**: 핸들러를 실행할 수 있는 핸들러 어댑터 조회
+>3. **핸들러 어댑터 실행**: 핸들러 어댑터 실행
+>4. **핸들러 실행: 핸들러** 어댑터가 실제 핸들러 실행
+>5. **ModelAndView 반환**: 핸들러 어댑터는 반환받은 정보를 ModelAndView로 변환해서 반환
+>6. **viewResolver 호출**: 뷰 리졸버 찾고 실행
+>7. **View 반환**: 뷰 리졸거나 논리이름→물리이름으로 바꾸고 렌더링 담당하는 뷰 객체 반환
+>8. **뷰 렌더링**: 뷰를 통해 뷰 렌더링
 
 ## 주요 인터페이스
 
-<aside>
-💡
 
-대부분을 인터페이스로 제공하기 때문에 DispatcherServlet의 변경 없이 원하는 기능을 변경하거나 확장할 수 있다
-
-</aside>
+>💡대부분을 인터페이스로 제공하기 때문에 DispatcherServlet의 변경 없이 원하는 기능을 변경하거나 확장할 수 있다
 
 - 핸들러 매핑 `org.springframework.web.servlet.HandlerMapping`
 - 핸들러 어댑터 `org.springframework.web.servlet.HandlerAdapter`
@@ -106,16 +98,9 @@ public class MyHttpRequestHandler implements HttpRequestHandler {
 
 # 뷰 리졸버
 
-<aside>
-💡
-
-**스프링부트가 자주 등록하는 뷰 리졸버**
-
-1 = BeanNameViewResolver: 빈 이름으로 뷰를 찾아서 반환함
-
-2 = InternalResourceViewResolver: JSP를 처리할 수 있는 뷰를 반환함
-
-</aside>
+> 💡**스프링부트가 자주 등록하는 뷰 리졸버** <br/>
+> 1 = BeanNameViewResolver: 빈 이름으로 뷰를 찾아서 반환함 <br/>
+> 2 = InternalResourceViewResolver: JSP를 처리할 수 있는 뷰를 반환함 <br/>
 
 1. **핸들러 어댑터 호출**
     1. 뷰 논리 이름 획득
